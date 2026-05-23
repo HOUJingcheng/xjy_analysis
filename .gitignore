@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (committed via git, but raw data can be large)
+data/raw/*.mp4
+data/raw/*.wav
+
+# Output
+output/*.png
+output/*.html
+
+# OS
+.DS_Store
+Thumbs.db
